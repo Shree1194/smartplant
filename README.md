@@ -1,3 +1,27 @@
+# 🌱 Smart Plant Monitoring System
+
+> An IoT-based smart plant monitoring system using ESP8266 + Blynk to track soil moisture, temperature & humidity in real-time.
+
+[![IoT](https://img.shields.io/badge/IoT-ESP8266-orange?style=flat-square)](https://www.espressif.com/)
+[![Blynk](https://img.shields.io/badge/Blynk-Connected-green?style=flat-square)](https://blynk.io/)
+
+## 🔧 Features
+- Real-time soil moisture monitoring via sensors
+- Temperature & humidity tracking (DHT sensor)
+- LCD display for local readings
+- Blynk app integration for remote monitoring
+
+## 🛠️ Hardware
+- ESP8266 NodeMCU
+- DHT11/DHT22 sensor
+- Soil moisture sensor
+- I2C LCD Display
+- Blynk IoT Platform
+
+**Author:** [Aadesh Kapadnis](https://linkedin.com/in/aadesh-kapadnis)
+
+---
+
 #define BLYNK_PRINT Serial
 #include <ESP8266WiFi.h>
 #include <BlynkSimpleEsp8266.h>
